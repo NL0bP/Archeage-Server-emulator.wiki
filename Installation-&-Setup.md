@@ -22,7 +22,7 @@ This guide will help you get started with the AAEmu project both as an experienc
    
    Go to [AAEmu Repository](https://github.com/NL0bP/Archeage-Server-emulator) and download the repository.
    
-   We strongly recommend to use the `develop` branch (stable).
+   We strongly recommend to use the `client_version/3.0_client(2017-03-15)+` branch (stable).
    
    You can download the repository as a `zip` file or `clone` it using git.
 
