@@ -36,5 +36,5 @@
 - A: https://mega.nz/#F!C3Q0WQjT!vRUethZLPiYSo2B4nE_etg
 ***
 - Q: Do you have a already pre-compiled version of the dev branch as of 04/01/2024?
-- A: This includes batch scripts to start the files as well, but you still need to follow the wiki in regards to setup (except the latest SQL file is included in your server source already so do not replace the server side one). This just gives you access to the latest source code for version 3.0.3.0 without needing visual studio (although the source code is included). https://github.com/NL0bP/AAEmu/releases
+- A: This includes batch scripts to start the files as well, but you still need to follow the wiki in regards to setup (except the latest SQL file is included in your server source already so do not replace the server side one). This just gives you access to the latest source code for version 3.0.3.0 without needing visual studio (although the source code is included). https://github.com/NL0bP/Archeage-Server-emulator/releases
 ***
