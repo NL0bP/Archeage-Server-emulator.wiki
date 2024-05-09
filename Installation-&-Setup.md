@@ -1,6 +1,6 @@
 ![](https://boards.aaemu.pw/assets/files/2018-10-11/1539288486-150348-aaemu-blank-text.png)
 
-Make sure you checked our [Understanding AAEmu Components](https://github.com/NL0bP/AAEmu/wiki/Components) page to get a better understanding on each of the components you are going to use and install towards this guide.
+Make sure you checked our [Understanding AAEmu Components](https://github.com/NL0bP/Archeage-Server-emulator/wiki/Components) page to get a better understanding on each of the components you are going to use and install towards this guide.
 
 ## Getting Started
 
@@ -20,7 +20,7 @@ This guide will help you get started with the AAEmu project both as an experienc
 
 1. Download - AAEmu Repository
    
-   Go to [AAEmu Repository](https://github.com/NL0bP/AAEmu) and download the repository [AAEmu 3.0.3.0](https://github.com/NL0bP/AAEmu/tree/client_version/3.0_client(2017-03-15)%2B).
+   Go to [AAEmu Repository](https://github.com/NL0bP/Archeage-Server-emulator) and download the repository [AAEmu 3.0.3.0](https://github.com/NL0bP/Archeage-Server-emulator/tree/client_version/3.0_client(2017-03-15)%2B).
    
    We strongly recommend to use the `client_version/3.0_client(2017-03-15)+` branch.
    
@@ -30,7 +30,7 @@ This guide will help you get started with the AAEmu project both as an experienc
 
 1. Download - Archeage Reference Sqlite Database
 
-    [Attention! The format of the database has been changed:](https://github.com/NL0bP/AAEmu/commit/f02a1b42d6c87629dce7a08b34cd3da5db82802b)
+    [Attention! The format of the database has been changed:](https://github.com/NL0bP/Archeage-Server-emulator/commit/f02a1b42d6c87629dce7a08b34cd3da5db82802b)
     - Now requires the database compact.server.table.sqlite3 - contains server tables;
     - Now the database required is compact.sqlite3 - the database from the current client;
 
