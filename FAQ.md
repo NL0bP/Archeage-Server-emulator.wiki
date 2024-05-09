@@ -5,7 +5,7 @@
 - A: Delete the ArcheAge folder entirely from your documents directory with the client closed, if it continues to crash please provide details including the crash log.
 ***
 - Q: Where can I find the wiki?
-- A: https://github.com/NL0bP/AAEmu/wiki
+- A: https://github.com/NL0bP/Archeage-Server-emulator/wiki
 ***
 - Q: How do I make my own server?
 - A: For local hosting of your own server, the guide can be found on the wiki. If you have any issues, please provide a detailed description and screenshots. We will improve the guide in future.
